@@ -1,7 +1,7 @@
 # Daily art opportunity report
 
 Checked: 9 sources
-New opportunities: 0
+New opportunities: 1
 
 ## Empleo
 - Sin novedades detectadas.
@@ -13,7 +13,7 @@ New opportunities: 0
 - Sin novedades detectadas.
 
 ## Convocatorias / residencias
-- Sin novedades detectadas.
+- [ResoluciÃ³n por la que se publica la valoraciÃ³n de mÃ©ritos definitiva [30/11/2026]](https://cms.museoreinasofia.es/sites/default/files/Recursos/21 - Resolucion_Valoracion Definitiva fase de concurso_Arte Contemporaneo.pdf) — Museo Reina Sofía
 
 ## Cobertura / problemas
 - Fuentes con incidencia: 3
