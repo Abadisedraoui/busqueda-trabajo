@@ -1,7 +1,7 @@
 # Daily art opportunity report
 
 Checked: 9 sources
-New opportunities: 1
+New opportunities: 4
 
 ## Empleo
 - Sin novedades detectadas.
@@ -13,7 +13,7 @@ New opportunities: 1
 - Sin novedades detectadas.
 
 ## Convocatorias / residencias
-- Sin novedades detectadas.
+- [ResoluciÃ³n por la que se conceden las becas de investigaciÃ³n [04/12/2026]](https://cms.museoreinasofia.es/sites/default/files/Recursos/report_Resolucion de concesion becas_EV_MNCARS_2026-27.pdf) — Museo Reina Sofía
 
 ## Cobertura / problemas
 - Fuentes con incidencia: 3
