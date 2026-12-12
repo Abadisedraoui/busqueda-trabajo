@@ -1,7 +1,7 @@
 # Daily art opportunity report
 
 Checked: 9 sources
-New opportunities: 2
+New opportunities: 0
 
 ## Empleo
 - Sin novedades detectadas.
@@ -13,7 +13,7 @@ New opportunities: 2
 - Sin novedades detectadas.
 
 ## Convocatorias / residencias
-- [Bases de la convocatoria [11/12/2026]](https://cms.museoreinasofia.es/sites/default/files/Recursos/report_Resolucion convocatoria de becas MNCARS 2027-2028.pdf) — Museo Reina Sofía
+- Sin novedades detectadas.
 
 ## Cobertura / problemas
 - Fuentes con incidencia: 3
