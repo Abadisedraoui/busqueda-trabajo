@@ -16,7 +16,8 @@ New opportunities: 0
 - Sin novedades detectadas.
 
 ## Cobertura / problemas
-- Fuentes con incidencia: 3
+- Fuentes con incidencia: 4
 - Museo Nacional del Prado: blocked
+- Museo Reina Sofía: blocked
 - Comunidad de Madrid - Artes visuales: error HTTP 404
 - Comunidad de Madrid - Convocatorias jóvenes: error HTTP 404
